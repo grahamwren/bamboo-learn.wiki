@@ -1,5 +1,11 @@
 # Bamboo Learning Progress Report
 WrenGhannamCerasoli
+
+## Abstract
+Our data model for this project will be an educational institution.
+
+Our application will be responsible for managing student and class information for a school, similar to existing examples. It will support course enrollment, assignment submission and grading, and  user information. Using a log of changes or a similar solution, updates to a course will produce notifications to the instructors and students associated with said course.
+
 ## Abilities by User-Type by Data Model
 | User-Type | Model | Ability |
 | :------ | :------------- | :------------- |
@@ -56,26 +62,25 @@ Frontend Languages:
 - HTML5 generated with Slim@3.0.8
 - CSS generated with SASS@3.5.3
 
-#### Stack:
-Frontend:
+### Stack
+##### Frontend:
 - Javascript
-- Bootstrap
+- Bootstrap4
 - HTML5
 - Slim
 - jQuery
 - SASS
 
-Backend
+##### Backend:
 - Ruby
 - Rails5
-- RVM
 - YARV
 - MRI
 - MySQL
 - Puma and Cowboy
 
-Infrastructure
-- Heroku (Ubuntu@16.04)
+##### Infrastructure:
+- Heroku
 - RVM
 - ClearDB
 - Github
