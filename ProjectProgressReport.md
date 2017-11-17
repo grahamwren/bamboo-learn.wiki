@@ -45,9 +45,12 @@ Our application will be responsible for managing student and class information f
 | | Submission | no additional actions
 
 ## ER Diagram
+MWB File: [here](https://github.com/grahamwren/bamboo-learn/wiki/ERDiagramMVP.mwb)
 ![ERDiagram](ERDiagramMVP.png)
 
 ## Technical Specifications
+Code: [GitHub](https://github.com/grahamwren/bamboo-learn)
+Website: [Bamboo Learn](https://bamboo-learn.herokuapp.com)
 Language: Ruby@2.4.4
 
 Web Framework: Rails@5.1.4
