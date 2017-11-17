@@ -1,5 +1,6 @@
 # Technical Specifications
 Language: Ruby@2.4.4
+
 Web Framework: Rails@5.1.4
 - Database Adapter: ActiveRecord@5.1.4
 - Login Management: Devise@4.3.0
