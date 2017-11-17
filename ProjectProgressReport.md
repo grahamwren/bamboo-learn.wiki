@@ -32,6 +32,7 @@ Our application will be responsible for managing student and class information f
 | | | delete (in courses for which they are an instructor)
 | | Submission | index (in courses for which they are an instructor)
 | | | view (in courses for which they are an instructor)
+| | | edit (only to assign a grade, in courses for which they are an instructor)
 | Admin | All | All teacher abilities
 | | User | create (all)
 | | | edit (all)
