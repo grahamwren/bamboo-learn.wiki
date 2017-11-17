@@ -50,7 +50,9 @@ MWB File: [here](https://github.com/grahamwren/bamboo-learn/wiki/ERDiagramMVP.mw
 
 ## Technical Specifications
 Code: [GitHub](https://github.com/grahamwren/bamboo-learn)
+
 Website: [Bamboo Learn](https://bamboo-learn.herokuapp.com)
+
 Language: Ruby@2.4.4
 
 Web Framework: Rails@5.1.4
