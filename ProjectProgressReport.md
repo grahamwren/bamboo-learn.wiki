@@ -47,6 +47,7 @@ Our application will be responsible for managing student and class information f
 
 ## ER Diagram
 MWB File: [here](https://github.com/grahamwren/bamboo-learn/wiki/ERDiagramMVP.mwb)
+
 ![ERDiagram](ERDiagramMVP.png)
 
 ## Technical Specifications
