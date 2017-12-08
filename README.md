@@ -65,7 +65,7 @@ If logged in as a teacher:
         * If you click edit,  you can edit assignment details, which include name of assignment, description of assignment, total points, and due date.
     * List of assignments for this course with option of delete
     * New Assignment 
-* /assignments/new?
+* /assignments/new
     * If you click new assignment, you can create an assignment for this course and specify its name, description, total points, and due date.
 * /users
     * List of users with option of view
@@ -89,7 +89,7 @@ If logged in as an admin:
         * If you click edit, you can edit you can view and edit your information, which include email, first name, last name, and date of birth.
     * List of users with option of delete
     * Add User
-* /users/new?
+* /users/new
     * If you click add user, you can create a user and specify his/her school id, email, first name, last name, description, date of birth, and user type.
 * /registration
    * List of courses with options of add
@@ -98,5 +98,5 @@ If logged in as an admin:
         * If you click edit, you can edit course details, which include short name, long name, description, and instructor.
     * List of courses with option of delete
     * Create Course
-* /courses/new?
+* /courses/new
     * If you click on create course, you can create a course and specify its short name, long name, description, and instructor.
